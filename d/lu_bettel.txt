@@ -1,0 +1,9 @@
+@lu_bettel|49.8|6.1|lu|Bettel
+Appartement touristique (nom non renseigné)|ap||||||vh|yb|mo
+Chalet Iernz|ch|||An d'Lauterbaach 7|9452||vc|xy|mo
+Chalet Musel|ch|||An d'Lauterbaach 5|9452||ve|y1|mo
+Chalet Our|ch|||An d'Lauterbaach 1|9452||vg|y5|mo
+Chalet Péitruss|ch|||An d'Lauterbaach 11|9452||va|xu|mo
+Chalet Sauer|ch|||An d'Lauterbaach 3|9452||vf|y3|mo
+Chalet Uelzecht|ch|||An d'Lauterbaach 9|9452||vb|xw|mo
+Relax & Massage|ch||||||vc|y1|mo

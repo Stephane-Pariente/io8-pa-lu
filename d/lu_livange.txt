@@ -1,0 +1,4 @@
+@lu_livange|49.4|6.0|lu|Livange
+Ibis|h|||Rue de Turi 11|3378||10u|v4|o
+Ibis Budget|h|||Rue de Turi 9|3378||10t|v0|o
+Il Camino|mo||||||ya|zc|o

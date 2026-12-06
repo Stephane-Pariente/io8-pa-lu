@@ -1,0 +1,7 @@
+@lu_lultzhausen|49.8|5.7|lu|Lultzhausen
+Auberge de Jeunesse Lultzhausen|ah|||An der Driicht 20|9666||uc|1gp|o
+Gourmet & Relax Hotel De La Sure|h|4|||||v2|1t8|o
+Hôtel Beau Site|h||||||v1|1sp|o
+Hôtel Bissen|h||||||t0|1yw|o
+Le Postillon|h|3|||||uk|1td|o
+Auberge de jeunesse (nom non renseigné)|ah||||||u9|1gx|mo

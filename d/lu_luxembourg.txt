@@ -1,0 +1,76 @@
+@lu_luxembourg|49.4|6.0|lu|Luxembourg
+Luxora Grand Hospitality S.a.r.l|h||500|Grand-Rue 85|1661||1mw|zi|o
+DoubleTree by Hilton Hotel Luxembourg|h|4|345|Rue Jean Engling 12|1466||1uq|151|o
+Hôtel Le Royal|h|5|159|Boulevard Royal 12|2449||1nf|z5|o
+B&B Hotels Luxembourg Centre Cloche d'Or|h||150|Rue Gerhard Mercator 3|2182||1ei|y3|o
+Park Inn|h||99|Avenue de la Gare 45-47|1611||1k7|111|o
+Grand Hotel Victor Hugo|h|4|66|Avenue Victor Hugo 3-5|1750||1oq|ym|o
+Coque Hotel|h|3|36||||1q9|16s|o
+Hostellerie du Grünewald|h||36|Route d'Echternach 10-14|1453||1ss|12g|o
+Hotel Bristol|h||30|Rue de Strasbourg 11|2561||1jw|10l|o
+Hotel Zurich|h||11|Rue Joseph Junck 36|1839||1js|10c|o
+Auberge Gaglioti|h|||Rue du Fort Neipperg 64|2230||1jz|116|o
+Aurore|h||||||1hp|yf|o
+Belappart|h||||||1jy|11b|o
+Christophe Colomb|h|||Rue d'Anvers 10|1130||1ki|103|o
+City Hotel|h|||Rue de Strasbourg 1|2561||1jy|10t|o
+City Rooms|mh|||Rue de Neudorf 46|2222||1o5|15r|o
+Delta|h||||||1k3|z9|o
+Empire|h||||||1jg|10w|o
+Fort Reinsheim|h||||||1kl|xl|o
+Four Stars|h||||||1k9|10g|o
+Grand Hotel Cravat|h|4|||||1ma|101|o
+Grand Hotel Victor Hugo - Annexe|h||||||1or|yr|o
+Halcyon Days|h|||Rue Ermesinde 1|1469||1ox|wj|o
+Hotel Grey|h|||Rue Joseph Junck 4|1839||1jo|10x|o
+Hotel Villa Pétrusse|h||||||1lz|yo|o
+Hôtel Domus|h|||Avenue Monterey 37|2163||1mf|yr|o
+Hôtel Français|h|||Place d'Armes 14|1136||1mt|zv|o
+Hôtel Le Chatelet|h|||Boulevard de la Pétrusse 2|2320||1k5|yz|o
+Hôtel Le Lavandin|h|||Rue de la Lavande 23|1923||1r4|14t|o
+Hôtel Meliá Luxembourg|h|4||Park Dräi Eechelen 1|1499||1od|13e|o
+Hôtel Parc Belle-Vue|h||||||1lf|y0|o
+Hôtel Parc Plaza|h||||||1le|xu|o
+Hôtel Pax|h||||||1gw|13a|o
+Hôtel Perrin|h|||Rue de Strasbourg 9|2561||1jx|10n|o
+Hôtel Simoncini|h||||||1md|102|o
+Hôtel Vauban|h|||Place Guillaume II 8-10|1648||1mm|10b|o
+Hôtel Yasha|h|||Rue Joseph Junck 27|1839||1jq|10d|o
+Hôtel des Ducs|h||||||1ki|102|o
+Hôtel-Restaurant Chez Anna et Jean|h||||||1fu|13r|o
+INNSiDE by Meliá|h|4||Rue Henri M. Schnadt 12|2530||1eb|w2|o
+Ibis Styles|h|||Rue Joseph Junck 30|1839||1jr|10g|o
+Il Piccolo Mondo|h||||||1mc|1af|o
+Jj32|h|||Rue Joseph Junck 32|1839||1js|10e|o
+Kazakiwi|h|||Rue de Strasbourg 13|2561||1jw|10k|o
+Key Inn Serviced Residences Belair|h||||||1lh|ws|o
+Key-Inn Serviced Residences Limpertsberg|h||||||1ow|wa|o
+Key-Inn Serviced Residences Parc Merl|h||||||1l8|ur|o
+La Pipistrelle|h|||Montée du Grund 26|1645||1lw|11g|o
+Le Place d'Armes|h|5|||||1mt|zs|o
+Les Jardins d’Anais|h|||Place Sainte-Cunégonde 2|1367||1np|13n|o
+Luxembourg Marriott Hôtel Alfa|h|||Place de la Gare 16|1616||1jr|10x|o
+Mama Shelter|h||||||1pf|13z|o
+Marco Polo|h|||Rue du Fort Neipperg 27|2230||1kj|11o|o
+Mercure Luxembourg|h||||||1pr|19q|o
+Novotel Luxembourg Centre|h|4||Rue du Laboratoire 35|1911||1l1|127|o
+Novotel Luxembourg Kirchberg|h|4||Rue du Fort Niedergrünewald 6|2226||1pe|14b|o
+Novotel Suites Luxembourg|h|4||Avenue John F. Kennedy 13|1855||1p6|14a|o
+Parc Belair|h||||||1ll|uq|o
+Parc Hotel Alvisse|h|4||Route d'Echternach 120|1453||1uk|16v|o
+Piemont|h||||||1k7|xd|o
+Piso Bea Moroy|mh||||||1ja|11z|o
+Roomeo Love Room|h|||Rue Joseph Junck 21|1839||1jp|10f|o
+Rooms Lux City|h|||Rue de la Vallée 48|2130||1jw|y8|o
+Siweburen|h||||||1r6|s1|o
+Sofitel Luxembourg Europe|h|5||Rue du Fort Niedergrünewald 4|2226||1p9|143|o
+Sofitel Luxembourg Le Grand Ducal|h|||Boulevard d'Avranches 40|1160||1l5|129|o
+Studios Plein Centre|mh|||Rue Michel Rodange 23|||1kr|za|o
+The Central Luxembourg Kirchberg|h|||Rue du Kiem 5|1857||1px|19k|o
+Trust Inn|h||||||1pu|1gj|o
+Youth Hostel Luxembourg-City|ah|||Rue du Fort Olisy 2|2261||1n6|12b|o
+d'Gölle Klack|h|||Rue Sigefroi 1|2536||1mr|113|o
+Appart-Rent Funckenhaus|ap|||Rue de Neudorf 267|2221||1pn|19m|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Rue des Trévires 89|||1je|12z|mo
+Casa Cosi|ap|||Rue Louvigny 10|||1mh|zs|mo
+Résidence du Lys - Perrin Apartments|ap|||Rue Adolphe Fischer 15|1520||1kp|yr|mo

@@ -1,0 +1,11 @@
+@lu_wiltz|49.8|5.8|lu|Wiltz
+Hotel-Restaurant Beim Schlass|h||||||1a5|126|o
+Hôtel-Restaurant Aux Tanneries de Wiltz|h|||Am Bongert 14|9550||1bc|10r|o
+Jim|ch||||||1a2|160|mo
+Jitz|ch||||||19x|13c|mo
+Mathieu|ch||||||1al|12c|mo
+Pappa Klein|ch||||||1ai|12a|mo
+Paradiso|ch||||||19z|16k|mo
+Pow Wow|ch||||||1a3|161|mo
+Ranch Moot|ch||||||186|z5|mo
+Totem|ch||||||18c|zm|mo

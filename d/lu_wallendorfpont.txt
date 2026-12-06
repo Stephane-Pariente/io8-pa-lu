@@ -1,0 +1,5 @@
+@lu_wallendorfpont|49.7|6.1|lu|Wallendorf-Pont
+Dimmer|h|||Grenzwee 4|9392||1cg|1gu|o
+Dimmer "Al Gare"|h|||Grenzwee 2|9392||1cd|1gp|o
+Chalet (nom non renseigné)|ch||||||1bb|1gp|mo
+Hôtel (nom non renseigné)|h|||Eechternacherstrooss 5|9392||1cb|1gt|mo

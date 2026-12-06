@@ -1,0 +1,4 @@
+@lu_diekirch|49.7|6.0|lu|Diekirch
+Esplanade Hotel|h||||||1b7|189|o
+Home Prince Jean|ah|||Rue du Floss 36|9232||1au|146|o
+Hôtel du Parc|h||||||1a4|180|o

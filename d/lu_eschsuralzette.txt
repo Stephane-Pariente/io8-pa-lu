@@ -1,0 +1,10 @@
+@lu_eschsuralzette|49.3|5.8|lu|Esch-sur-Alzette
+Auberge de Jeunesse Esch-sur-Alzette|ah|||Boulevard John F. Kennedy 17|4170||1hs|1fb|o
+Hôtel de la Poste|h|||Rue de l'Alzette 107|4011||1hn|1dr|o
+Ibis Esch Belval|h|||Avenue du Rock'n'Roll 12|4361||1ju|14n|o
+Minett Trail Kabaisercher: Pump it up!|h|||Ellergronn|4114||1cp|1co|o
+Residhome|h||||||1k9|141|o
+The Seven Hotel|h||||||1fx|1ff|o
+Topaz|h||||||1ic|1e3|o
+Casa de sapalee|ch|||Rue Pierre Kersch 28|4175||1f7|1cx|mo
+Maison Rosati|ch||||||19q|1f0|mo

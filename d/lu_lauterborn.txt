@@ -1,0 +1,4 @@
+@lu_lauterborn|49.6|6.2|lu|Lauterborn
+Archibald de Prince|h|||6|6562||1iv|1gb|o
+Fromburger Hof, Apartment A|ap||||||1e2|1lv|mo
+Fromburger Hof, Apartment C|ap||||||1e1|1lt|mo

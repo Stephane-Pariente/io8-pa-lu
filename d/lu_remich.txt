@@ -1,0 +1,5 @@
+@lu_remich|49.4|6.2|lu|Remich
+Hostellerie des Pêcheurs|h||8|Route de Stadtbredimus 45|5570||164|1dn|o
+Casa49|h|||Route de Stadtbredimus 49|5570||166|1dq|o
+Domaine la Forêt|h|||Route de l'Europe 36|5531||154|17w|o
+Hôtel de l'Esplanade|h|||Esplanade 5|5533||142|1b0|o

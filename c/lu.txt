@@ -1,0 +1,490 @@
+@lu_dirbach|49.7|5.8|lu|Dirbach
+Camping Berkel|mh||||||1qe|1la|o
+Bungalow 201|ch||||||1dj|1gw|mo
+Bungalow 212|ch||||||1dc|1gq|mo
+Bungalow 219|ch||||||1d9|1gv|mo
+Bungalow 227|ch||||||1d7|1gz|mo
+Bungalow 229|ch||||||1d8|1h2|mo
+Bungalow 231|ch||||||1d9|1h4|mo
+Bungalow 232|ch||||||1da|1h6|mo
+Bungalow 233|ch||||||1db|1h7|mo
+Bungalow 236|ch||||||1d4|1gs|mo
+Bungalow 238|ch||||||1d3|1gt|mo
+Bungalow 240|ch||||||1d2|1gv|mo
+Bungalow 242|ch||||||1d1|1gt|mo
+Bungalow 243|ch||||||1d2|1h1|mo
+Bungalow 244|ch||||||1d0|1gy|mo
+Bungalow 245|ch||||||1d1|1h3|mo
+Bungalow 246|ch||||||1d0|1h0|mo
+Bungalow 247|ch||||||1d0|1h4|mo
+Bungalow 248|ch||||||1cz|1h2|mo
+Bungalow 249|ch||||||1d0|1h6|mo
+Bungalow 250|ch||||||1cz|1h4|mo
+Bungalow 251|ch||||||1cz|1h8|mo
+Bungalow 252|ch||||||1cy|1h6|mo
+Bungalow 253|ch||||||1cy|1ha|mo
+Bungalow 254|ch||||||1cx|1h7|mo
+Bungalow 255|ch||||||1cx|1hc|mo
+Bungalow 256|ch||||||1cw|1h9|mo
+Bungalow 257|ch||||||1cw|1hd|mo
+Bungalow 258|ch||||||1cw|1hh|mo
+Bungalow 259|ch||||||1cy|1hf|mo
+Bungalow 260|ch||||||1d1|1gr|mo
+Bungalow 261|ch||||||1d0|1gv|mo
+Bungalow 262|ch||||||1d2|1gq|mo
+Bungalow 263|ch||||||1d1|1go|mo
+Bungalow 264|ch||||||1d3|1gp|mo
+Bungalow 265|ch||||||1d2|1gm|mo
+Bungalow 266|ch||||||1d5|1go|mo
+Bungalow 267|ch||||||1d3|1gm|mo
+Bungalow 268|ch||||||1d6|1gn|mo
+Bungalow 269|ch||||||1d4|1gl|mo
+Bungalow 271|ch||||||1d6|1gl|mo
+Bungalow 280|ch||||||1da|1gn|mo
+Bungalow 284|ch||||||1cz|1gp|mo
+Bungalow 286|ch||||||1cz|1gr|mo
+Bungalow 288|ch||||||1cz|1gt|mo
+Bungalow 290|ch||||||1d0|1gi|mo
+Bungalow 291|ch||||||1d2|1ge|mo
+Bungalow 292|ch||||||1d2|1gi|mo
+Bungalow 293|ch||||||1d3|1gf|mo
+Bungalow 294|ch||||||1d3|1gi|mo
+Bungalow 295|ch||||||1d3|1gc|mo
+Bungalow 296|ch||||||1d6|1gb|mo
+Bungalow 297|ch||||||1d5|1gd|mo
+Bungalow 298|ch||||||1d5|1gg|mo
+Bungalow 299|ch||||||1d6|1gi|mo
+Bungalow 701|ch||||||1d4|1g8|mo
+Bungalow 702|ch||||||1d2|1g8|mo
+Bungalow 703|ch||||||1d4|1g5|mo
+Bungalow 704|ch||||||1d3|1g5|mo
+Bungalow 705|ch||||||1d5|1g3|mo
+Bungalow 706|ch||||||1d3|1g2|mo
+Bungalow 707|ch||||||1d5|1g1|mo
+Bungalow 708|ch||||||1d3|1fz|mo
+Bungalow 709|ch||||||1d5|1fy|mo
+Bungalow 720|ch||||||1d0|1fv|mo
+Bungalow 721|ch||||||1d1|1fx|mo
+Bungalow 722|ch||||||1cz|1fx|mo
+Bungalow 723|ch||||||1d0|1fz|mo
+Bungalow 724|ch||||||1cy|1fz|mo
+Bungalow 725|ch||||||1d0|1g2|mo
+Bungalow 726|ch||||||1cy|1g2|mo
+Bungalow 727|ch||||||1d0|1g4|mo
+Bungalow 728|ch||||||1cy|1g4|mo
+Bungalow 729|ch||||||1cx|1gb|mo
+Bungalow 730|ch||||||1cy|1g6|mo
+Bungalow 731|ch||||||1d0|1ga|mo
+Bungalow 733|ch||||||1cz|1gf|mo
+Bungalow 751|ch||||||1cx|1gt|mo
+Bungalow 752|ch||||||1cv|1gw|mo
+Bungalow 753|ch||||||1cx|1gw|mo
+Bungalow 754|ch||||||1cv|1gz|mo
+Bungalow 755|ch||||||1cx|1gz|mo
+Bungalow 756|ch||||||1cv|1h2|mo
+Bungalow 757|ch||||||1cx|1h2|mo
+Bungalow 758|ch||||||1ct|1gx|mo
+Bungalow 759|ch||||||1ct|1h0|mo
+Bungalow 760|ch||||||1cs|1h3|mo
+Bungalow 761|ch||||||1cu|1h5|mo
+Bungalow 762|ch||||||1cs|1h6|mo
+Bungalow 763|ch||||||1cu|1h8|mo
+Bungalow 764|ch||||||1cs|1h9|mo
+Bungalow 765|ch||||||1cu|1hb|mo
+Bungalow 766|ch||||||1cs|1hc|mo
+Bungalow 767|ch||||||1cs|1he|mo
+Bungalow 768|ch||||||1ct|1hg|mo
+Bungalow 769|ch||||||1cu|1he|mo
+Bunglaow 228|ch||||||1d6|1h0|mo
+Bunglaow 237|ch||||||1d3|1gx|mo
+Bunglaow 239|ch||||||1d3|1gz|mo
+Bunglaow 241|ch||||||1d4|1h2|mo
+Gîte Eechbaach|ch|||Eschbaach 12A|9153||1oc|1st|mo
+@lu_luxembourg|49.4|6.0|lu|Luxembourg
+Luxora Grand Hospitality S.a.r.l|h||500|Grand-Rue 85|1661||1mw|zi|o
+DoubleTree by Hilton Hotel Luxembourg|h|4|345|Rue Jean Engling 12|1466||1uq|151|o
+Hôtel Le Royal|h|5|159|Boulevard Royal 12|2449||1nf|z5|o
+B&B Hotels Luxembourg Centre Cloche d'Or|h||150|Rue Gerhard Mercator 3|2182||1ei|y3|o
+Park Inn|h||99|Avenue de la Gare 45-47|1611||1k7|111|o
+Grand Hotel Victor Hugo|h|4|66|Avenue Victor Hugo 3-5|1750||1oq|ym|o
+Coque Hotel|h|3|36||||1q9|16s|o
+Hostellerie du Grünewald|h||36|Route d'Echternach 10-14|1453||1ss|12g|o
+Hotel Bristol|h||30|Rue de Strasbourg 11|2561||1jw|10l|o
+Hotel Zurich|h||11|Rue Joseph Junck 36|1839||1js|10c|o
+Auberge Gaglioti|h|||Rue du Fort Neipperg 64|2230||1jz|116|o
+Aurore|h||||||1hp|yf|o
+Belappart|h||||||1jy|11b|o
+Christophe Colomb|h|||Rue d'Anvers 10|1130||1ki|103|o
+City Hotel|h|||Rue de Strasbourg 1|2561||1jy|10t|o
+City Rooms|mh|||Rue de Neudorf 46|2222||1o5|15r|o
+Delta|h||||||1k3|z9|o
+Empire|h||||||1jg|10w|o
+Fort Reinsheim|h||||||1kl|xl|o
+Four Stars|h||||||1k9|10g|o
+Grand Hotel Cravat|h|4|||||1ma|101|o
+Grand Hotel Victor Hugo - Annexe|h||||||1or|yr|o
+Halcyon Days|h|||Rue Ermesinde 1|1469||1ox|wj|o
+Hotel Grey|h|||Rue Joseph Junck 4|1839||1jo|10x|o
+Hotel Villa Pétrusse|h||||||1lz|yo|o
+Hôtel Domus|h|||Avenue Monterey 37|2163||1mf|yr|o
+Hôtel Français|h|||Place d'Armes 14|1136||1mt|zv|o
+Hôtel Le Chatelet|h|||Boulevard de la Pétrusse 2|2320||1k5|yz|o
+Hôtel Le Lavandin|h|||Rue de la Lavande 23|1923||1r4|14t|o
+Hôtel Meliá Luxembourg|h|4||Park Dräi Eechelen 1|1499||1od|13e|o
+Hôtel Parc Belle-Vue|h||||||1lf|y0|o
+Hôtel Parc Plaza|h||||||1le|xu|o
+Hôtel Pax|h||||||1gw|13a|o
+Hôtel Perrin|h|||Rue de Strasbourg 9|2561||1jx|10n|o
+Hôtel Simoncini|h||||||1md|102|o
+Hôtel Vauban|h|||Place Guillaume II 8-10|1648||1mm|10b|o
+Hôtel Yasha|h|||Rue Joseph Junck 27|1839||1jq|10d|o
+Hôtel des Ducs|h||||||1ki|102|o
+Hôtel-Restaurant Chez Anna et Jean|h||||||1fu|13r|o
+INNSiDE by Meliá|h|4||Rue Henri M. Schnadt 12|2530||1eb|w2|o
+Ibis Styles|h|||Rue Joseph Junck 30|1839||1jr|10g|o
+Il Piccolo Mondo|h||||||1mc|1af|o
+Jj32|h|||Rue Joseph Junck 32|1839||1js|10e|o
+Kazakiwi|h|||Rue de Strasbourg 13|2561||1jw|10k|o
+Key Inn Serviced Residences Belair|h||||||1lh|ws|o
+Key-Inn Serviced Residences Limpertsberg|h||||||1ow|wa|o
+Key-Inn Serviced Residences Parc Merl|h||||||1l8|ur|o
+La Pipistrelle|h|||Montée du Grund 26|1645||1lw|11g|o
+Le Place d'Armes|h|5|||||1mt|zs|o
+Les Jardins d’Anais|h|||Place Sainte-Cunégonde 2|1367||1np|13n|o
+Luxembourg Marriott Hôtel Alfa|h|||Place de la Gare 16|1616||1jr|10x|o
+Mama Shelter|h||||||1pf|13z|o
+Marco Polo|h|||Rue du Fort Neipperg 27|2230||1kj|11o|o
+Mercure Luxembourg|h||||||1pr|19q|o
+Novotel Luxembourg Centre|h|4||Rue du Laboratoire 35|1911||1l1|127|o
+Novotel Luxembourg Kirchberg|h|4||Rue du Fort Niedergrünewald 6|2226||1pe|14b|o
+Novotel Suites Luxembourg|h|4||Avenue John F. Kennedy 13|1855||1p6|14a|o
+Parc Belair|h||||||1ll|uq|o
+Parc Hotel Alvisse|h|4||Route d'Echternach 120|1453||1uk|16v|o
+Piemont|h||||||1k7|xd|o
+Piso Bea Moroy|mh||||||1ja|11z|o
+Roomeo Love Room|h|||Rue Joseph Junck 21|1839||1jp|10f|o
+Rooms Lux City|h|||Rue de la Vallée 48|2130||1jw|y8|o
+Siweburen|h||||||1r6|s1|o
+Sofitel Luxembourg Europe|h|5||Rue du Fort Niedergrünewald 4|2226||1p9|143|o
+Sofitel Luxembourg Le Grand Ducal|h|||Boulevard d'Avranches 40|1160||1l5|129|o
+Studios Plein Centre|mh|||Rue Michel Rodange 23|||1kr|za|o
+The Central Luxembourg Kirchberg|h|||Rue du Kiem 5|1857||1px|19k|o
+Trust Inn|h||||||1pu|1gj|o
+Youth Hostel Luxembourg-City|ah|||Rue du Fort Olisy 2|2261||1n6|12b|o
+d'Gölle Klack|h|||Rue Sigefroi 1|2536||1mr|113|o
+Appart-Rent Funckenhaus|ap|||Rue de Neudorf 267|2221||1pn|19m|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Rue des Trévires 89|||1je|12z|mo
+Casa Cosi|ap|||Rue Louvigny 10|||1mh|zs|mo
+Résidence du Lys - Perrin Apartments|ap|||Rue Adolphe Fischer 15|1520||1kp|yr|mo
+@lu_vianden|49.8|6.0|lu|Vianden
+Auberge du Château|h||32|Grand-Rue 74|9410||111|1kk|o
+Auberge de Jeunesse Vianden|ah||10|Montée du Château 3|9408||11j|1jq|o
+Auberge Aal Veianen « Beim Hunn »|h|||Grand-Rue 114|9411||11a|1k2|o
+Auberge de l'Our|h|||Rue de la Gare 35|9420||118|1lr|o
+Belvédère|h|||Route de Diekirch 4|9409||10h|1k2|o
+Gîte rural Bivels|mh||||||18a|1he|o
+Heintz|h|||Grand-Rue 55|9410||110|1kq|o
+Hôtel Belle-Vue|h|||Rue de la Gare 3|9420||116|1mo|o
+Nagel|h|||Route de Bettel 3|9415||zu|1po|o
+Petry|h|||Rue de la Gare 15|9420||116|1m4|o
+Victor Hugo|h|||Rue Victor Hugo 1|9414||119|1lo|o
+Chalet (nom non renseigné)|ch||||||102|1lh|mo
+@lu_wiltz|49.8|5.8|lu|Wiltz
+Hotel-Restaurant Beim Schlass|h||||||1a5|126|o
+Hôtel-Restaurant Aux Tanneries de Wiltz|h|||Am Bongert 14|9550||1bc|10r|o
+Jim|ch||||||1a2|160|mo
+Jitz|ch||||||19x|13c|mo
+Mathieu|ch||||||1al|12c|mo
+Pappa Klein|ch||||||1ai|12a|mo
+Paradiso|ch||||||19z|16k|mo
+Pow Wow|ch||||||1a3|161|mo
+Ranch Moot|ch||||||186|z5|mo
+Totem|ch||||||18c|zm|mo
+@lu_echternach|49.6|6.2|lu|Echternach
+Le Petit Poète|h||12|Place du Marché 13|6460||1n1|1pc|o
+Auberge de Jeunesse d'Echternach|ah|||Rue Grégoire Schouppe 100|6479||1jz|1nz|o
+Bel Air|h|4||Route de Berdorf 1|6409||1p5|1i5|o
+Bon Accueil|h|||Rue des Merciers 3|6464||1n9|1ov|o
+Eden au Lac|h|||Oam Nonnesees 1|6474||1kp|1l2|o
+La Maison|h|||Place du Marché 30|6460||1n6|1oy|o
+Le Postillon|h|||Rue de Luxembourg 7|6450||1mu|1p0|o
+Le Postillon SÀRL|h|||Rue de Luxembourg 7|6450||1mv|1p0|o
+Maison d'hôtes (nom non renseigné)|mh||||||1h5|1q5|mo
+@lu_eschsuralzette|49.3|5.8|lu|Esch-sur-Alzette
+Auberge de Jeunesse Esch-sur-Alzette|ah|||Boulevard John F. Kennedy 17|4170||1hs|1fb|o
+Hôtel de la Poste|h|||Rue de l'Alzette 107|4011||1hn|1dr|o
+Ibis Esch Belval|h|||Avenue du Rock'n'Roll 12|4361||1ju|14n|o
+Minett Trail Kabaisercher: Pump it up!|h|||Ellergronn|4114||1cp|1co|o
+Residhome|h||||||1k9|141|o
+The Seven Hotel|h||||||1fx|1ff|o
+Topaz|h||||||1ic|1e3|o
+Casa de sapalee|ch|||Rue Pierre Kersch 28|4175||1f7|1cx|mo
+Maison Rosati|ch||||||19q|1f0|mo
+@lu_bettel|49.8|6.1|lu|Bettel
+Appartement touristique (nom non renseigné)|ap||||||vh|yb|mo
+Chalet Iernz|ch|||An d'Lauterbaach 7|9452||vc|xy|mo
+Chalet Musel|ch|||An d'Lauterbaach 5|9452||ve|y1|mo
+Chalet Our|ch|||An d'Lauterbaach 1|9452||vg|y5|mo
+Chalet Péitruss|ch|||An d'Lauterbaach 11|9452||va|xu|mo
+Chalet Sauer|ch|||An d'Lauterbaach 3|9452||vf|y3|mo
+Chalet Uelzecht|ch|||An d'Lauterbaach 9|9452||vb|xw|mo
+Relax & Massage|ch||||||vc|y1|mo
+@lu_beaufort|49.7|6.1|lu|Beaufort
+Auberge Rustique|ah|||Rue du Château 55|6313||11h|1g5|o
+Binsfeld|h|||Montée du Château 1|6314||118|1gt|o
+Hostellerie de Beaufort|ah|||Grand-Rue 59|6310||123|1gw|o
+Meyer|h|||Grand-Rue 120|6310||13w|1gr|o
+Youth Hostel Beaufort|ah|||Route de Dillingen 55|6315||12e|1i7|o
+Chalet (nom non renseigné)|ch||||||13y|1ed|mo
+Chalet (nom non renseigné)|ch||||||142|1f0|mo
+@lu_clervaux|49.9|5.9|lu|Clervaux
+Koener|h||45|Grand-Rue 14|9710||16j|10c|o
+Hôtel International|h||44|Grand-Rue 10|9710||16k|108|o
+Le Clervaux|h||22|Grand-Rue 9|9710||16n|10a|o
+Hôtel des Nations|h|||Rue de la Gare 29|9707||18t|yh|o
+Hôtel du Commerce|h|||Route de Marnach 2|9709||16s|zx|o
+Le Claravallis|h|||Rue de la Gare 3|9707||18d|yd|o
+@lu_lultzhausen|49.8|5.7|lu|Lultzhausen
+Auberge de Jeunesse Lultzhausen|ah|||An der Driicht 20|9666||uc|1gp|o
+Gourmet & Relax Hotel De La Sure|h|4|||||v2|1t8|o
+Hôtel Beau Site|h||||||v1|1sp|o
+Hôtel Bissen|h||||||t0|1yw|o
+Le Postillon|h|3|||||uk|1td|o
+Auberge de jeunesse (nom non renseigné)|ah||||||u9|1gx|mo
+@lu_berdorf|49.7|6.2|lu|Berdorf
+Berdorfer Eck|mh||7|Rue d'Echternach 53|6550||yf|16k|o
+Kinnen|h|||Rue d'Echternach 2|6550||xq|15k|o
+Le Bisdorff|h|||An der Heeschbech 39|6551||ux|15d|o
+Pérékop|h|||Rue d'Echternach 89|6550||xb|188|o
+Trail-Inn|h|||Rue d'Echternach 1|6550||xt|15g|o
+@lu_strassen|49.5|5.9|lu|Strassen
+Dany Hotel|h|||Route d'Arlon 72|8008||x2|1fa|o
+L'Olivier|h|4||Route d'Arlon 140A|8008||xh|1ce|o
+Mandarina Hotel|h|4||Route d'Arlon 218|8010||xu|19b|o
+Appartement touristique (nom non renseigné)|ap||||||y2|1he|mo
+SHS Suite Home Sweet|ap||||||x6|1dx|mo
+@lu_mondorflesbains|49.4|6.1|lu|Mondorf-les-Bains
+Beau Séjour|h||||||sx|1dz|o
+Casino 2000|h||||||tz|1dr|o
+Hotel am Klouschter|h|||Avenue Marie-Adélaïde 8|5635||t8|1fi|o
+Parc Hotel|h||||||sn|1f0|o
+Hôtel (nom non renseigné)|h|||Avenue Docteur Klein 4|5630||sv|1e0|mo
+@lu_senningerberg|49.5|6.1|lu|Senningerberg
+Casa Borghese|h||10|Route de Trèves 86|2633||14i|z7|o
+Charlie's Gare|h|||Rue du Golf 2|1638||15k|yz|o
+Mandarina Hotel|h|||Route de Trèves 22|2633||131|wn|o
+NH Luxembourg|h|||Heienhaff 1|1736||125|wy|o
+@lu_lasauvage|49.4|5.7|lu|Lasauvage
+Le Presbytère|h||10|Rue de la Crosnière 1|4696||xm|11w|o
+Auberge an der Schoul|ah||5|Place de Saintignon 1|4698||yg|11i|o
+Simpleviu Lasauvage|ch|||Place de Saintignon 82|4698||yj|11e|mo
+Wagon Fond de Gras|ch||||||11p|171|mo
+@lu_remich|49.4|6.2|lu|Remich
+Hostellerie des Pêcheurs|h||8|Route de Stadtbredimus 45|5570||164|1dn|o
+Casa49|h|||Route de Stadtbredimus 49|5570||166|1dq|o
+Domaine la Forêt|h|||Route de l'Europe 36|5531||154|17w|o
+Hôtel de l'Esplanade|h|||Esplanade 5|5533||142|1b0|o
+@lu_wahlhausen|49.8|5.9|lu|Wahlhausen
+Aparthotel La Sapinière|ap|||An der Deckt 1A|9841||1h4|1jo|o
+La Sapinière|ap|||An der Deckt 1A|9841||1h6|1jw|mo
+La Sapinière|ap|||An der Deckt 1A|9841||1h5|1jb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1f1|1qn|mo
+@lu_wallendorfpont|49.7|6.1|lu|Wallendorf-Pont
+Dimmer|h|||Grenzwee 4|9392||1cg|1gu|o
+Dimmer "Al Gare"|h|||Grenzwee 2|9392||1cd|1gp|o
+Chalet (nom non renseigné)|ch||||||1bb|1gp|mo
+Hôtel (nom non renseigné)|h|||Eechternacherstrooss 5|9392||1cb|1gt|mo
+@lu_hollenfels|49.5|5.9|lu|Hollenfels
+Auberge de jeunesse Hollenfels|ah|||Rue du Château 2|7435||1n0|15w|o
+Chalet Rasmussen / Scout Kuelbecherhaff|ah||||||1q1|1bk|o
+Hôtel Direndall|h||||||1gp|1h1|o
+chu'mani asbl|mh|||Am Eck 1|7435||1n4|15m|o
+@lu_weiswampach|50.0|5.9|lu|Weiswampach
+Hôtel-restaurant Belvedere Vianden SARL|h||42|Gruuss-Strooss 22|9990||12s|1e0|o
+Hotel Anatura|h|4|||||12n|19d|o
+Hôtel Keup|h||||||13x|1bg|o
+@lu_wasserbillig|49.6|6.3|lu|Wasserbillig
+Veloberge Op Der Millen|mh||5||||142|1k0|o
+Hôtel Hengen|h|||Route d'Echternach 2|6617||vs|1k5|o
+Am Fuussebau|ch||||||vg|13a|mo
+@lu_dudelange|49.3|5.9|lu|Dudelange
+Floater|h||1|Rue du Centenaire 1|||1c9|1eq|o
+Cottage Hotel|h|||Rue Auguste Liesch 10|3474||1d0|1eo|o
+Gréng Scouten a Guiden|ch||||||1dx|1df|mo
+@lu_scheidgen|49.6|6.2|lu|Scheidgen
+Bon Repos|h|||Route d'Echternach 28|6250||1ei|18k|o
+Appartement touristique (nom non renseigné)|ap||||||19x|1g1|mo
+Chalet (nom non renseigné)|ch|||Rue Juckenfeld 41|6250||1h9|1am|mo
+@lu_reisdorf|49.7|6.1|lu|Reisdorf
+Chalet (nom non renseigné)|ch|||Um Stued 18|9390||196|16g|mo
+Chalet (nom non renseigné)|ch|||Um Stued 8|9390||19m|16y|mo
+Chalet (nom non renseigné)|ch||||||19y|17b|mo
+@lu_lauterborn|49.6|6.2|lu|Lauterborn
+Archibald de Prince|h|||6|6562||1iv|1gb|o
+Fromburger Hof, Apartment A|ap||||||1e2|1lv|mo
+Fromburger Hof, Apartment C|ap||||||1e1|1lt|mo
+@lu_asselborn|49.9|5.8|lu|Asselborn
+Barteshaus|mh||||||1ji|y0|o
+Hôtel Restaurant Lamy|h||||||1nd|1gb|o
+Relais Postal|h|||Posteck 5|9940||1i4|1bh|o
+@lu_buurschterplage|49.8|5.9|lu|Buurschter-Plage
+Coccon Hotels|h||||||uo|1ef|o
+La Rive|h|4||1|9164||v0|1er|o
+Bungalow|ch||||||uk|1ek|mo
+@lu_bascharage|49.4|5.7|lu|Bascharage
+Carpini|h|||Avenue de Luxembourg 79|4950||19i|1ko|o
+De Brauhotel|h|||Boulevard John F. Kennedy 1|4930||1an|1n5|o
+Gulliver|h|||Rue Nicolas Meyers 58|4918||17e|1ii|o
+@lu_bleesmillen|49.7|6.0|lu|Bleesmillen
+Chalet Casa Vino|ch||||||1cd|1gh|mo
+Ferienwohnung Bleesmillen|ap|||1b|9359||1cm|1fv|mo
+Gitotel|ch||||||1c9|1ga|mo
+@lu_eselborn|49.9|5.8|lu|Eselborn
+Chalet des Ardennes|mh||||||12c|1fw|o
+Golf de Clervaux|h|4||Mecherwee 22|9748||17j|1k1|o
+SNJ Center Weicherdange|ah||||||12b|1hn|o
+@lu_foetz|49.4|5.9|lu|Foetz
+Dao|h|||Rue du Brill 164|3898||xd|va|o
+Stand Inn|h|||Rue du Brill 7|3898||y4|tl|o
+Kabaischen in Bergem|ch||||||y6|12y|mo
+@lu_diekirch|49.7|6.0|lu|Diekirch
+Esplanade Hotel|h||||||1b7|189|o
+Home Prince Jean|ah|||Rue du Floss 36|9232||1au|146|o
+Hôtel du Parc|h||||||1a4|180|o
+@lu_livange|49.4|6.0|lu|Livange
+Ibis|h|||Rue de Turi 11|3378||10u|v4|o
+Ibis Budget|h|||Rue de Turi 9|3378||10t|v0|o
+Il Camino|mo||||||ya|zc|o
+@lu_findel|49.5|6.1|lu|Findel
+Moxy Hotel Luxembourg Airport|h||130||||113|vh|o
+ibis budget Luxembourg Aéroport|h||71|Route de Trèves|2632||110|uj|o
+@lu_remerschen|49.3|6.2|lu|Remerschen
+Auberge de Jeunesse Schengen/Remerschen|ah||30|Wäistrooss 31|5440||1h7|16i|o
+Château de Schengen|h||||||1b9|1a2|o
+@lu_erpeldangesursure|49.7|5.9|lu|Erpeldange-sur-Sûre
+Hôtel Herckmans|h||16||||14p|1jb|o
+Hôtel Restaurant Dahm|h|||Porte des Ardennes 57|9145||19z|1n5|o
+@lu_beringen|49.6|5.9|lu|Beringen
+Hôtel Martha|h|||Am Kaesch 2|7593||18a|1nm|o
+Auberge de jeunesse (nom non renseigné)|ah||3||||1ll|1hb|mo
+@lu_bettembourg|49.4|6.0|lu|Bettembourg
+Parc Merveilleux|h||1||||ug|x0|o
+Bernini|h|||Route de Luxembourg 163|3254||z5|s1|o
+@lu_eschette|49.6|5.7|lu|Eschette
+Auberge Roudbaach|h||||||1dr|1sz|o
+Chalet (nom non renseigné)|ch|||Rue Principale 3A|8817||1pq|1g1|mo
+@lu_grundhof|49.7|6.2|lu|Grundhof
+Appart Hotel Ernz Noire|h|||Route de Beaufort 2|6360||11n|100|o
+Brimer|h|||Route de Beaufort 1|6360||11k|108|o
+@lu_olingen|49.5|6.2|lu|Olingen
+Brasserie Monkel|h|||Rue de Roodt-sur-Syre 1|6950||1dy|vy|o
+Auberge Peitry|ap||||||19q|rt|mo
+@lu_capellen|49.5|5.8|lu|Capellen
+Auberge Restaurant l'Empire|h||||||15u|1hx|o
+Motel Drive-In|mo|||Route d'Arlon 1|8310||136|1k1|o
+@lu_dirbachplage|49.8|5.9|lu|Dirbach-Plage
+Dirbach Plage|h|||10|9153||xg|12a|o
+Lodgetent|ch||||||z0|13n|mo
+@lu_calmus|49.6|5.8|lu|Calmus
+Ecolodges Péitche Lauer|h||||||1b0|1eh|o
+Gîte|ap|||Haaptstrooss 19|8525||ye|194|mo
+@lu_petange|49.4|5.7|lu|Pétange
+Threeland|h|4||Rue Pierre Hamer 50|4737||17x|1aq|o
+Groupe Hl. Franz vun Assisi|ch||||||15e|1bc|mo
+@lu_bour|49.6|5.9|lu|Bour
+Gwendy|h|||Rue de Luxembourg 3|7412||s4|wu|o
+Temps d'Or|h||||||sk|126|o
+@lu_walferdange|49.5|6.0|lu|Walferdange
+Hostellerie Stafelter|h|||Rue de Dommeldange 1|7222||185|11k|o
+Moris|h|||Place des Martyrs 1|7220||186|10s|o
+@lu_kleinbettingen|49.5|5.7|lu|Kleinbettingen
+Hôtel Jacoby|h|||Rue de la Gare 11|8380||148|1ny|o
+La Gaichel|h||||||1hv|1av|o
+@lu_pommerloch|49.8|5.7|lu|Pommerloch
+Hôtel Pommerloch|h|||Wohlber 2|9638||18g|18o|o
+Motel Pommerloch|mo||||||17x|18q|o
+@lu_buurschtermillen|49.8|5.9|lu|Buurschter-Millen
+Hôtel du Moulin|h|||1|9164||vi|1gb|o
+Leweck Resort|h|4|||||y8|1gu|o
+@lu_bigelbach|49.7|6.1|lu|Bigelbach
+Novasol Ferienwohnung Marianne Wolter-Linden|ap|||12a|6340||188|1fv|mo
+Villa Waldeslust|ch||||||19j|1jm|mo
+@lu_reuler|49.9|5.9|lu|Reuler
+Saint-Hubert|h|||Am Bierg 9|9768||16l|11a|o
+Tourisme Rural|mh||||||17r|11x|o
+@lu_larochette|49.6|6.1|lu|Larochette
+Youth hostel Larochette|ah||23|Rue Osterbour 45|7622||1gl|wq|o
+@lu_bavigne|49.8|5.7|lu|Bavigne
+A Schmetten|mh||6|Mecherwee 6|9635||yc|156|o
+@lu_gralingen|49.8|5.9|lu|Gralingen
+Appartement touristique (nom non renseigné)|ap|||Rue Principale 7|9375||12f|1jb|mo
+@lu_nothum|49.8|5.7|lu|Nothum
+Chalet (nom non renseigné)|ch|||An der Driicht 8|9678||12e|1db|mo
+@lu_alzingen|49.4|6.0|lu|Alzingen
+AlzInn|h|||Rue Nicolas Wester 2|5836||19x|18u|o
+@lu_hesperange|49.4|6.0|lu|hesperange
+Alzin|h|||Rue Nicolas Wester 2|||19x|18u|o
+@lu_christnach|49.6|6.1|lu|Christnach
+B&B White Pearl|mh|||Lëtsch 29|7640||1fb|1dj|o
+@lu_hautcharage|49.4|5.8|lu|Hautcharage
+Béierhaascht|h|||Avenue de Luxembourg 240|4940||1by|yd|o
+@lu_umreschweier|49.6|5.7|lu|Um Rëschweier
+Chalet Rëschweier - Girl Guides Colpach-bas|ch|||1|8526||17h|10f|mo
+@lu_clemency|49.4|5.7|lu|Clemency
+Château de Clemency|mh|||Rue de l'Église 18|4965||1j2|1cf|o
+@lu_tetange|49.3|5.9|lu|Tétange
+Den alen Arbed's Büro|ch|||Rue de l'Industrie 33|3774||1dd|11c|mo
+@lu_stadtbredimus|49.4|6.2|lu|Stadtbredimus
+Ecluse|h|3||Wäistrooss 29|5450||1af|18w|o
+@lu_rumelange|49.3|5.9|lu|Rumelange
+Gonner Haus|h|||Rue des Mines 3|3714||18y|ws|o
+@lu_steinheim|49.7|6.3|lu|Steinheim
+Gruber|h|||Route d'Echternach 36|6585||xe|1cl|o
+@lu_linger|49.4|5.7|lu|Linger
+Gîte Red Rock Trail Linger|ap|||Rue de la Libération 41|4797||19u|1fo|mo
+@lu_girsterklaus|49.6|6.3|lu|Girsterklaus
+Hazelnut House|mh|||5|6558||1fd|1iw|o
+@lu_mersch|49.6|6.0|lu|Mersch
+Hostellerie Val Fleuri|ah|||Rue Lohr 28|7545||15r|vx|o
+@lu_heffingen|49.6|6.1|lu|Heffingen
+Hostellerie de la Vallée|h|||Millewee 8|7653||1aj|106|o
+@lu_differdange|49.4|5.7|lu|Differdange
+Hotel De Klenge Casino|h|||Place du Marché 10-12|4621||y6|1g2|o
+@lu_kautenbach|49.8|5.9|lu|Kautenbach
+Huberty|h|||Duerfstrooss 3|9663||16b|wh|o
+@lu_niederkorn|49.4|5.7|lu|Niederkorn
+Hôtel 151|mh|||Route de Bascharage 151|4513||145|1i2|o
+@lu_wemperhardt|50.0|5.9|lu|Wemperhardt
+Hôtel Wemperhardt|h|||Op der Haart 24|9999||15i|178|o
+@lu_belvaux|49.4|5.8|lu|Belvaux
+Kabaischen Bieles-Réideng|ch|||Belval-Rédange-Halte 2|4446||sf|yj|mo
+@lu_arsdorf|49.7|5.7|lu|Arsdorf
+La Diligence|h|||Rue du Lac 3|8808||18h|13u|o
+@lu_mullerthal|49.6|6.2|lu|Mullerthal
+Le Cigalon|h|||Rue de l'Ernz Noire 1|6245||1h5|u5|o
+@lu_munsbach|49.5|6.1|lu|Munsbach
+Légère Premium Hotel Luxembourg|h|||Rue Gabriel Lippmann 11|5365||135|1bl|o
+@lu_roder|49.9|5.9|lu|Roder
+Manoir Kasselslay|h|||Hënnescht Duerf 9|9769||17c|1eo|o
+@lu_scheierhaff|49.4|6.2|lu|Scheierhaff
+Mercure Luxembourg Kikuoka Golf & Spa|h|||100|5412||1ht|uj|o
+@lu_mondercange|49.4|5.8|lu|Mondercange
+Monvillage|h|||Rue d'Esch 2|3920||10q|1fu|o
+@lu_bigonville|49.7|5.7|lu|Bigonville
+Moulin de Bigonville|h|||Bigonville-Moulin 1|8814||1bc|rv|o
+@lu_enscherange|49.9|5.8|lu|Enscherange
+Rackésmillen, Hotel|h|||Am Burreneck 2|9747||rt|1gp|o
+@lu_roeser|49.4|6.0|lu|Roeser
+Re'ser Stuff|h|||Grand-Rue 32|3394||13e|14h|o
+@lu_fischbach|49.9|5.9|lu|Fischbach
+Reiff|h|||Hauptstrooss 4|9749||1cv|1c7|o
+@lu_ahn|49.5|6.3|lu|Ahn
+Restaurant Mathes|h|||Route du Vin 37|5401||zp|yg|o
+@lu_bourscheid|49.8|5.9|lu|Bourscheid
+Saint-Fiacre|h|||Groussgaass 4|9140||tt|18l|o
+@lu_urspelt|49.9|5.9|lu|Urspelt
+Schlass Ischpelt|h|4||Am Schlass 1|9774||1cr|14g|o
+@lu_grevenmacher|49.5|6.2|lu|Grevenmacher
+Simon's Plaza|h|4||Potaschberg 7|6776||1da|1j9|o
+@lu_ehnen|49.5|6.2|lu|Ehnen
+White Swan|h|||Route du Vin 131|5416||s2|1g5|o

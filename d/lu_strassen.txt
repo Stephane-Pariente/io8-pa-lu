@@ -1,0 +1,6 @@
+@lu_strassen|49.5|5.9|lu|Strassen
+Dany Hotel|h|||Route d'Arlon 72|8008||x2|1fa|o
+L'Olivier|h|4||Route d'Arlon 140A|8008||xh|1ce|o
+Mandarina Hotel|h|4||Route d'Arlon 218|8010||xu|19b|o
+Appartement touristique (nom non renseigné)|ap||||||y2|1he|mo
+SHS Suite Home Sweet|ap||||||x6|1dx|mo

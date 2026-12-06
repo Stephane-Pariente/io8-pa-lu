@@ -1,0 +1,13 @@
+@lu_vianden|49.8|6.0|lu|Vianden
+Auberge du Château|h||32|Grand-Rue 74|9410||111|1kk|o
+Auberge de Jeunesse Vianden|ah||10|Montée du Château 3|9408||11j|1jq|o
+Auberge Aal Veianen « Beim Hunn »|h|||Grand-Rue 114|9411||11a|1k2|o
+Auberge de l'Our|h|||Rue de la Gare 35|9420||118|1lr|o
+Belvédère|h|||Route de Diekirch 4|9409||10h|1k2|o
+Gîte rural Bivels|mh||||||18a|1he|o
+Heintz|h|||Grand-Rue 55|9410||110|1kq|o
+Hôtel Belle-Vue|h|||Rue de la Gare 3|9420||116|1mo|o
+Nagel|h|||Route de Bettel 3|9415||zu|1po|o
+Petry|h|||Rue de la Gare 15|9420||116|1m4|o
+Victor Hugo|h|||Rue Victor Hugo 1|9414||119|1lo|o
+Chalet (nom non renseigné)|ch||||||102|1lh|mo

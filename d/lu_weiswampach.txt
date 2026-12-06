@@ -1,0 +1,4 @@
+@lu_weiswampach|50.0|5.9|lu|Weiswampach
+Hôtel-restaurant Belvedere Vianden SARL|h||42|Gruuss-Strooss 22|9990||12s|1e0|o
+Hotel Anatura|h|4|||||12n|19d|o
+Hôtel Keup|h||||||13x|1bg|o

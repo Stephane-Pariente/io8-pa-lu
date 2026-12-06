@@ -1,0 +1,7 @@
+@lu_clervaux|49.9|5.9|lu|Clervaux
+Koener|h||45|Grand-Rue 14|9710||16j|10c|o
+Hôtel International|h||44|Grand-Rue 10|9710||16k|108|o
+Le Clervaux|h||22|Grand-Rue 9|9710||16n|10a|o
+Hôtel des Nations|h|||Rue de la Gare 29|9707||18t|yh|o
+Hôtel du Commerce|h|||Route de Marnach 2|9709||16s|zx|o
+Le Claravallis|h|||Rue de la Gare 3|9707||18d|yd|o

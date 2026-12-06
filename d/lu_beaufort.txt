@@ -1,0 +1,8 @@
+@lu_beaufort|49.7|6.1|lu|Beaufort
+Auberge Rustique|ah|||Rue du Château 55|6313||11h|1g5|o
+Binsfeld|h|||Montée du Château 1|6314||118|1gt|o
+Hostellerie de Beaufort|ah|||Grand-Rue 59|6310||123|1gw|o
+Meyer|h|||Grand-Rue 120|6310||13w|1gr|o
+Youth Hostel Beaufort|ah|||Route de Dillingen 55|6315||12e|1i7|o
+Chalet (nom non renseigné)|ch||||||13y|1ed|mo
+Chalet (nom non renseigné)|ch||||||142|1f0|mo

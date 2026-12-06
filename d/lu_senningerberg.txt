@@ -1,0 +1,5 @@
+@lu_senningerberg|49.5|6.1|lu|Senningerberg
+Casa Borghese|h||10|Route de Trèves 86|2633||14i|z7|o
+Charlie's Gare|h|||Rue du Golf 2|1638||15k|yz|o
+Mandarina Hotel|h|||Route de Trèves 22|2633||131|wn|o
+NH Luxembourg|h|||Heienhaff 1|1736||125|wy|o

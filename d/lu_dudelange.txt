@@ -1,0 +1,4 @@
+@lu_dudelange|49.3|5.9|lu|Dudelange
+Floater|h||1|Rue du Centenaire 1|||1c9|1eq|o
+Cottage Hotel|h|||Rue Auguste Liesch 10|3474||1d0|1eo|o
+Gréng Scouten a Guiden|ch||||||1dx|1df|mo

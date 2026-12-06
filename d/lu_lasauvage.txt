@@ -1,0 +1,5 @@
+@lu_lasauvage|49.4|5.7|lu|Lasauvage
+Le Presbytère|h||10|Rue de la Crosnière 1|4696||xm|11w|o
+Auberge an der Schoul|ah||5|Place de Saintignon 1|4698||yg|11i|o
+Simpleviu Lasauvage|ch|||Place de Saintignon 82|4698||yj|11e|mo
+Wagon Fond de Gras|ch||||||11p|171|mo

@@ -1,0 +1,10 @@
+@lu_echternach|49.6|6.2|lu|Echternach
+Le Petit Poète|h||12|Place du Marché 13|6460||1n1|1pc|o
+Auberge de Jeunesse d'Echternach|ah|||Rue Grégoire Schouppe 100|6479||1jz|1nz|o
+Bel Air|h|4||Route de Berdorf 1|6409||1p5|1i5|o
+Bon Accueil|h|||Rue des Merciers 3|6464||1n9|1ov|o
+Eden au Lac|h|||Oam Nonnesees 1|6474||1kp|1l2|o
+La Maison|h|||Place du Marché 30|6460||1n6|1oy|o
+Le Postillon|h|||Rue de Luxembourg 7|6450||1mu|1p0|o
+Le Postillon SÀRL|h|||Rue de Luxembourg 7|6450||1mv|1p0|o
+Maison d'hôtes (nom non renseigné)|mh||||||1h5|1q5|mo
